@@ -1,0 +1,80 @@
+.clientDashboard-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.clientDashboard-sidebar {
+  width: 240px;
+  background: #2c3e50;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.clientDashboard-title {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.clientDashboard-nav {
+  list-style: none;
+  padding: 0;
+  flex-grow: 1;
+}
+
+.clientDashboard-navItem {
+  margin: 12px 0;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.clientDashboard-navItem:hover {
+  background: #34495e;
+}
+
+.clientDashboard-timer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #f1c40f;
+}
+
+.clientDashboard-logoutBtn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clientDashboard-logoutBtn:hover {
+  background: #c0392b;
+}
+
+.clientDashboard-main {
+  flex: 1;
+  padding: 25px;
+  background: #f9f9f9;
+}
+
+.clientDashboard-statusCard {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.clientDashboard-timeline {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.clientDashboard-timeline li {
+  margin-bottom: 8px;
+}

@@ -1,0 +1,136 @@
+.advocateDashboard-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.advocateDashboard-sidebar {
+  width: 240px;
+  background: #1e2a38;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.advocateDashboard-title {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.advocateDashboard-nav {
+  list-style: none;
+  padding: 0;
+  flex-grow: 1;
+}
+
+.advocateDashboard-navItem {
+  margin: 12px 0;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.advocateDashboard-navItem:hover {
+  background: #34495e;
+}
+
+.advocateDashboard-logoutBtn {
+  margin-top: 20px;
+  padding: 10px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.advocateDashboard-logoutBtn:hover {
+  background: #c0392b;
+}
+
+.advocateDashboard-main {
+  flex: 1;
+  padding: 25px;
+  background: #f9f9f9;
+}
+
+.advocateDashboard-section {
+  margin-bottom: 30px;
+}
+
+.advocateDashboard-cardGrid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.advocateDashboard-clientCard {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.advocateDashboard-clientCard:hover {
+  transform: scale(1.02);
+}
+
+.advocateDashboard-updateForm,
+.advocateDashboard-profileForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.advocateDashboard-updateForm input,
+.advocateDashboard-updateForm textarea,
+.advocateDashboard-updateForm select,
+.advocateDashboard-profileForm input,
+.advocateDashboard-profileForm textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.advocateDashboard-updateForm button,
+.advocateDashboard-profileForm button {
+  padding: 10px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.advocateDashboard-updateForm button:hover,
+.advocateDashboard-profileForm button:hover {
+  background: #0056b3;
+}
+
+.advocateDashboard-profileName {
+  font-size: 16px;
+  font-weight: bold;
+  color: #f1f1f1;
+  text-align: center;
+}
+.advocateDashboard-profileImage {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;   /* ✅ circle shape */
+  object-fit: cover;
+  border: 3px solid #fff;
+  margin-bottom: 10px;
+}
+
+
+.advocateDashboard-profileBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
